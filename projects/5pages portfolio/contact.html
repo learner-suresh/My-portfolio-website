@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Alex Johnson</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-contact">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="home.html">Alex Johnson</a>
+      <nav class="nav" id="main-nav">
+        <button id="nav-toggle" aria-label="Open menu">☰</button>
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="contact-hero fade-in">
+      <h1>Get in touch</h1>
+      <p>Have a project? Describe it below or reach me via email / socials.</p>
+    </section>
+
+    <section class="contact-grid fade-in">
+      <div class="contact-form">
+        <!-- Front-end form with validation. To make it functional, connect to a server endpoint or a service like Formspree. -->
+        <form id="contactForm" onsubmit="return handleContactForm(event)">
+          <label>
+            Name
+            <input type="text" name="name" id="name" required placeholder="Your name">
+          </label>
+
+          <label>
+            Email
+            <input type="email" name="email" id="email" required placeholder="you@example.com">
+          </label>
+
+          <label>
+            Message
+            <textarea name="message" id="message" rows="6" required placeholder="Tell me about your project"></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <button type="reset" class="btn btn-ghost">Reset</button>
+          </div>
+
+          <div id="formStatus" class="form-status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <aside class="contact-info">
+        <h3>Alternative contacts</h3>
+        <p><strong>Email:</strong> <a href="mailto:alex@example.com">alex@example.com</a></p>
+        <p><strong>Phone:</strong> <a href="tel:+1234567890">+1 234 567 890</a></p>
+
+        <h4>Socials</h4>
+        <div class="social-inline">
+          <a class="social" target="_blank" rel="noopener" href="#">YouTube</a>
+          <a class="social" target="_blank" rel="noopener" href="#">Instagram</a>
+          <a class="social" target="_blank" rel="noopener" href="#">TikTok</a>
+        </div>
+
+        <h4>Location</h4>
+        <!-- Optional: embed Google Maps or a static map. Replace src with a real embed if desired -->
+        <div class="map-wrap">
+          <iframe title="location" src="https://maps.google.com/maps?q=New%20Delhi&t=&z=13&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year-5"></span> Alex Johnson</div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="home.html">Home</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

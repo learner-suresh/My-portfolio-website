@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Suresh Murmu — Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <meta name="description" content="Personal portfolio of Suresh Murmu — Web Developer / Freelancer" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">Suresh Murmu</a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="btn btn-primary cta" id="hireBtn">Hire Me</button>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <h1>Hi, I'm <span class="accent">Suresh Murmu</span></h1>
+          <p class="lead">Web Developer • Front-end Engineer • Freelancer</p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Hire Me</a>
+            <a href="assets/YourName_CV.pdf" class="btn btn-outline" download>Download CV</a>
+          </div>
+
+          <div class="socials">
+            <a href="#">GitHub</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">Twitter</a>
+          </div>
+        </div>
+
+        <div class="hero-avatar reveal">
+          <div class="avatar-frame">
+            <img src="assets/profile.jpg" alt="Suresh Murmu" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about container" id="about">
+      <div class="about-grid">
+        <div class="about-photo reveal">
+          <img src="assets/profile.jpg" alt="Profile" />
+        </div>
+        <div class="about-content reveal">
+          <h2>About Me</h2>
+          <p>I'm a web developer focused on building clean and user-friendly experiences.</p>
+
+          <ul class="about-list">
+            <li><strong>Location:</strong> Your City, Country</li>
+            <li><strong>Experience:</strong> 3+ years building responsive websites</li>
+            <li><strong>Focus:</strong> Front-end, performance, accessibility</li>
+          </ul>
+
+          <div class="skills-inline">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">React</span>
+            <span class="tag">Node.js</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills container" id="skills">
+      <h2 class="section-title reveal">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill reveal">
+          <h3>HTML</h3>
+          <div class="progress" data-progress="95">
+            <span class="bar"></span>
+            <small class="percent">95%</small>
+          </div>
+        </div>
+
+        <div class="skill reveal">
+          <h3>CSS</h3>
+          <div class="progress" data-progress="90">
+            <span class="bar"></span>
+            <small class="percent">90%</small>
+          </div>
+        </div>
+
+        <div class="skill reveal">
+          <h3>JavaScript</h3>
+          <div class="progress" data-progress="85">
+            <span class="bar"></span>
+            <small class="percent">85%</small>
+          </div>
+        </div>
+
+        <div class="skill reveal">
+          <h3>React</h3>
+          <div class="progress" data-progress="80">
+            <span class="bar"></span>
+            <small class="percent">80%</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section class="portfolio container" id="portfolio">
+      <h2 class="section-title reveal">Portfolio</h2>
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <img src="assets/project1.jpg" alt="Project 1" />
+          <div class="project-body">
+            <h3>Project Title One</h3>
+            <p class="muted">A short description of the project.</p>
+            <div class="project-actions">
+              <a href="#" class="btn btn-sm">View Project</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <img src="assets/project2.jpg" alt="Project 2" />
+          <div class="project-body">
+            <h3>Project Title Two</h3>
+            <p class="muted">A short description of the project.</p>
+            <div class="project-actions">
+              <a href="#" class="btn btn-sm">View Project</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <img src="assets/project3.jpg" alt="Project 3" />
+          <div class="project-body">
+            <h3>Project Title Three</h3>
+            <p class="muted">A short description of the project.</p>
+            <div class="project-actions">
+              <a href="#" class="btn btn-sm">View Project</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact container" id="contact">
+      <h2 class="section-title reveal">Contact</h2>
+      <div class="contact-grid">
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input type="text" id="name" required />
+            <small class="error" id="nameError"></small>
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" required />
+            <small class="error" id="emailError"></small>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" rows="6" required></textarea>
+            <small class="error" id="messageError"></small>
+          </div>
+
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <div id="formSuccess" class="form-success"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Suresh Murmu. All rights reserved.</p>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

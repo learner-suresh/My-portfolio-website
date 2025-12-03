@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Your Name — Portfolio</title>
+    <meta name="description" content="Personal portfolio of Your Name — Web Developer" />
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Poppins:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons (uses simple inline SVGs; you can replace with icon font) -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Loading overlay -->
+    <div id="loader" class="loader">
+        <div class="loader-inner">
+            <div class="spinner"></div>
+            <p>Loading portfolio…</p>
+        </div>
+    </div>
+
+    <!-- Skip to content for accessibility -->
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Header / Navbar -->
+    <header id="header" class="header">
+        <div class="container header-inner">
+            <div class="brand">
+                <!-- Simple text-logo; replace with img if you have a logo -->
+                <a href="#home" class="logo" aria-label="Home">
+                    <span class="logo-mark" aria-hidden="true">SM</span>
+                    <span class="logo-text">Suresh Murmu</span>
+                </a>
+            </div>
+
+            <nav id="nav" class="nav" aria-label="Primary navigation">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-controls">
+                <button id="theme-toggle" class="btn icon-btn" aria-label="Toggle dark mode" title="Toggle theme">
+                    <!-- sun/moon icon will be swapped via CSS/JS -->
+                    <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                        <path
+                            d="M6.76 4.84l-1.8-1.79L3.17 4.83l1.79 1.8 1.8-1.79zM1 13h3v-2H1v2zm10 9h2v-3h-2v3zm7.04-17.75l1.79-1.8-1.79-1.79-1.8 1.79 1.8 1.8zM17.24 19.16l1.8 1.79 1.79-1.79-1.79-1.8-1.8 1.8zM20 11v2h3v-2h-3zM12 5a7 7 0 100 14 7 7 0 000-14z" />
+                    </svg>
+                </button>
+
+                <button id="menu-toggle" class="btn icon-btn menu-toggle" aria-label="Open menu" title="Menu">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- HERO -->
+        <section id="home" class="hero section">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="eyebrow">Hi, I'm</p>
+                    <h1 class="hero-title">Suresh Murmu</h1>
+                    <p class="hero-subtitle">Web Developer &amp; UI/UX enthusiast</p>
+                    <p class="hero-tagline">I build fast, accessible and beautiful web experiences.</p>
+                    <div class="hero-ctas">
+                        <a class="btn btn-primary" href="#contact">Hire Me</a>
+                        <a class="btn btn-outline" href="assets/CV.pdf" download>Download CV</a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="https://github.com/yourusername" aria-label="GitHub" class="social-link">GitHub</a>
+                        <a href="https://linkedin.com/in/yourusername" aria-label="LinkedIn"
+                            class="social-link">LinkedIn</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <!-- glassmorphism card with subtle gradient -->
+                    <div class="profile-card">
+                        <div class="profile-image">
+                            <img src="assets/profile.jpg" alt="Your Name" />
+                        </div>
+                        <div class="profile-meta">
+                            <h3>Suresh Murmu</h3>
+                            <p>Web Developer</p>
+                            <div class="profile-stats">
+                                <div><strong>2+</strong><span>Years</span></div>
+                                <div><strong>10+</strong><span>Projects</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- decorative animated gradient background -->
+            <div class="hero-bg" aria-hidden="true"></div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="section about">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-photo">
+                        <img src="assets/profile.jpg" alt="Your Name" />
+                    </div>
+                    <div class="about-content">
+                        <p class="lead">I'm a front-end developer focused on building performant, accessible, and
+                            delightful experiences on the web. I love JavaScript, clean UI, and solving real-world
+                            problems.</p>
+                        <ul class="about-list">
+                            <li><strong>Location:</strong> Burdwan, India</li>
+                            <li><strong>Experience:</strong> 2+ years in web development</li>
+                            <li><strong>Interests:</strong> UI/UX, Open Source, Performance</li>
+                        </ul>
+
+                        <div class="about-actions">
+                            <a class="btn" href="#projects">See Projects</a>
+                            <a class="btn btn-outline" href="assets/CV.pdf" download>Download CV</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="section skills">
+            <div class="container">
+                <h2 class="section-title">Skills</h2>
+                <p class="section-lead">Technologies and tools I use regularly.</p>
+
+                <div class="skills-grid">
+                    <!-- skill card (repeat) -->
+                    <div class="skill-card" data-skill-level="90">
+                        <div class="skill-icon" aria-hidden="true"><img src="assets/html.png" alt="html" width="45"></div>
+                        <h3>HTML</h3>
+                        <div class="progress-bar" aria-hidden="true">
+                            <div class="progress" style="--level:90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-skill-level="80">
+                        <div class="skill-icon" aria-hidden="true"><img src="assets/css.png" alt="css" width="45"></div>
+                        <h3>CSS</h3>
+                        <div class="progress-bar">
+                            <div class="progress" style="--level:80%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card" data-skill-level="85">
+                        <div class="skill-icon" aria-hidden="true"><img src="assets/js.png" alt="js" width="45"></div>
+                        <h3>JavaScript</h3>
+                        <div class="progress-bar">
+                            <div class="progress" style="--level:85%"></div>
+                        </div>
+                    </div>
+
+
+                    <div class="skill-card" data-skill-level="75">
+                        <div class="skill-icon" aria-hidden="true"><img src="assets/ui.png" alt="ui" width="45"></div>
+                        <h3>UI / Design</h3>
+                        <div class="progress-bar">
+                            <div class="progress" style="--level:75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section projects">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <p class="section-lead">A selection of recent work — click through for code or demos.</p>
+
+                <div class="projects-grid">
+                    <!-- Project card -->
+                    <article class="project-card">
+                        <div class="project-thumb">
+                            <img src="assets/project-1.png" alt="Project 1 screenshot">
+                        </div>
+                        <div class="project-body">
+                            <h3>Project One</h3>
+                            <p>Personal Portfolio website</p>
+                            <div class="project-links">
+                                <a href="https://github.com/learner-suresh/Portfolio-website-2" target="_blank"
+                                   >GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-thumb">
+                            <img src="assets/project-2.png" alt="Project 2 screenshot">
+                        </div>
+                        <div class="project-body">
+                            <h3>Project Two</h3>
+                            <p>Mordern Professional Portfolio Website</p>
+                            <div class="project-links">
+                                <a href="https://github.com/learner-suresh/Portfolio-website" target="_blank"
+                                    >GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-thumb">
+                            <img src="assets/project-3.png" alt="Project 3 screenshot">
+                        </div>
+                        <div class="project-body">
+                            <h3>Project Three</h3>
+                            <p>5 pages Portfolio</p>
+                            <div class="project-links">
+                                <a href="https://github.com/learner-suresh/5-pages-portfolio" target="_blank"
+                                    >GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- <article class="project-card">
+                        <div class="project-thumb">
+                            <img src="assets/project4.jpg" alt="Project 4 screenshot">
+                        </div>
+                        <div class="project-body">
+                            <h3>Project Four</h3>
+                            <p>Short description — creative UI / animations.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/yourusername/project4" target="_blank"
+                                    >GitHub</a>
+                                <a href="#" target="_blank" >Live demo</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- CONTACT -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <h2 class="section-title">Contact</h2>
+                <p class="section-lead">I'm open to new opportunities — send me a message.</p>
+
+                <div class="contact-grid">
+                    <form id="contact-form" class="contact-form" action="mailto:sureshmurmu0222@gmail.com" method="post"
+                        enctype="text/plain" novalidate>
+                        <div class="form-row">
+                            <label for="name">Name</label>
+                            <input id="name" name="name" type="text" placeholder="Your name" required>
+                        </div>
+                        <div class="form-row">
+                            <label for="email">Email</label>
+                            <input id="email" name="email" type="email" placeholder="you@domain.com" required>
+                        </div>
+                        <div class="form-row">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="6" placeholder="Tell me about your project…"
+                                required></textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                            <button type="reset" class="btn btn-outline">Reset</button>
+                        </div>
+                    </form>
+
+                    <aside class="contact-aside">
+                        <div class="contact-card">
+                            <h3>Get in touch</h3>
+                            <p>Email: <a href="mailto:sureshmurmu0222@gmail.com">sureshmurmu0222@gmail.com</a></p>
+                            <p>Location: Burdwan, India</p>
+                            <div class="contact-socials">
+                                <a href="https://github.com/yourusername" target="_blank" >GitHub</a>
+                                <a href="https://linkedin.com/in/yourusername" target="_blank"
+                                    >LinkedIn</a>
+                                <a href="https://twitter.com/yourusername" target="_blank" >Twitter</a>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> Suresh Murmu. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/learner-suresh" target="_blank">GitHub</a>
+                <a href="https://linkedin.com/in/yourusername" target="_blank" >LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to top -->
+    <button id="scroll-top" class="scroll-top" aria-label="Scroll to top" title="Scroll to top">↑</button>
+    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+    <!-- <script>
+        (function () {
+            emailjs.init("qVF5AOlahrorOENco"); // Replace with your EmailJS public key
+        })();
+
+        document.getElementById("contact-form").addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            emailjs.sendForm("service_9m7clzf", "portfolio_contact", this)
+                .then(() => {
+                    alert("✅ Message sent successfully! I’ll get back to you soon.");
+                    document.getElementById("contact-form").reset();
+                }, (error) => {
+                    console.error("EmailJS Error:", error);
+                    alert("❌ Failed to send message. Please try again later.");
+                });
+        });
+    </script> -->
+
+    <script src="js/script.js" defer></script>
+</body>
+
+</html>

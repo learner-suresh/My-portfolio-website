@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Alex Johnson</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-portfolio">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="home.html">Alex Johnson</a>
+      <nav class="nav" id="main-nav">
+        <button id="nav-toggle" aria-label="Open menu">☰</button>
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="portfolio-intro fade-in">
+      <h1>Portfolio</h1>
+      <p>Selected work — video edits, thumbnails, campaigns. Click any item to open the source or view details.</p>
+    </section>
+
+    <section class="portfolio-grid fade-in">
+      <!-- Grid of portfolio items -->
+      <article class="pf-card">
+        <a href="#" class="pf-link">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=60" alt="Project 1">
+          <div class="pf-card-body">
+            <h4>Music Video — Hypercuts</h4>
+            <p>Short-form edits for engagement spikes.</p>
+            <span class="tag">YouTube</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="pf-card">
+        <a href="#" class="pf-link">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=60" alt="Project 2">
+          <div class="pf-card-body">
+            <h4>Brand Campaign — Story Edit</h4>
+            <p>60s ad edit & SRT captions.</p>
+            <span class="tag">Campaign</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="pf-card">
+        <a href="#" class="pf-link">
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=60" alt="Project 3">
+          <div class="pf-card-body">
+            <h4>Thumbnail Bundle</h4>
+            <p>Custom thumbnail designs A/B tested for CTR.</p>
+            <span class="tag">Design</span>
+          </div>
+        </a>
+      </article>
+
+      <!-- add more items as needed -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year-3"></span> Alex Johnson</div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

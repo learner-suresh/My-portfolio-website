@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Alex Johnson — Content Creator & Video Editor</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Primary stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- SEO meta -->
+  <meta name="description" content="Alex Johnson — Content Creator & Video Editor. Portfolio, services, and contact." />
+</head>
+<body class="page-home">
+  <!-- Header / Nav (consistent across pages) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Alex Johnson</a>
+
+      <nav class="nav" id="main-nav">
+        <button id="nav-toggle" aria-label="Open menu">☰</button>
+        <ul class="nav-list">
+          <li><a href="home.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO: large background video or image -->
+  <main>
+    <section class="hero">
+      <!-- Use a short MP4/WEBM or a background image. Replace src with your file in assets/. -->
+      <video class="hero-media" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=60">
+        <source src="https://cdn.coverr.co/videos/coverr-abstract-lighting-1581?token=" type="video/mp4">
+        <!-- fallback background image will show via CSS -->
+      </video>
+
+      <div class="hero-overlay container">
+        <div class="hero-content">
+          <h1>Alex Johnson</h1>
+          <p class="tagline">Content Creator & Video Editor — Storyteller with fast edits and viral thumbnails</p>
+
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="portfolio.html">Watch My Work</a>
+            <a class="btn btn-ghost" href="contact.html">Hire Me</a>
+          </div>
+
+          <div class="social-inline" aria-label="Social links">
+            <!-- Replace # with your links -->
+            <a class="social" target="_blank" rel="noopener" href="#"><svg class="icon" viewBox="0 0 24 24"><path d="M20 3H4a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h8v-7H9v-3h3V9.5C12 6.5 13.9 5 16.8 5c1 0 1.9.1 2.1.1v2.3h-1.3c-1 0-1.3.6-1.3 1.2V12h2.6l-.4 3H16.6V21H20a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1z"/></svg></a>
+            <a class="social" target="_blank" rel="noopener" href="#"><svg class="icon" viewBox="0 0 24 24"><path d="M22 5.8c-.7.3-1.5.5-2.3.6.8-.5 1.5-1.3 1.8-2.2-.7.4-1.6.7-2.4.9-.7-.8-1.7-1.3-2.8-1.3-2.2 0-4 1.8-4 4 0 .3 0 .6.1.9-3.3-.2-6.3-1.8-8.2-4.4-.4.8-.6 1.7-.6 2.6 0 1.8.9 3.4 2.2 4.3-.6 0-1.1-.2-1.6-.4v.1c0 2.3 1.6 4.2 3.7 4.7-.4.1-.9.1-1.3.1-.3 0-.6 0-.9-.1.6 1.9 2.4 3.3 4.5 3.3C6.9 20 9 20.8 11.3 21.9c4.4-4.4 7.1-10 7.1-16.2 0-.2 0-.5 0-.7.5-.3 1.3-.8 1.8-1.1z"/></svg></a>
+            <a class="social" target="_blank" rel="noopener" href="#"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3C7.6 3 4 6.6 4 11c0 4.4 3.6 8 8 8s8-3.6 8-8c0-4.4-3.6-8-8-8zm1.1 11.1l-3.8-2.2 3.8-2.2v4.4z"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick intro / features -->
+    <section class="intro container fade-in">
+      <div class="grid two-col">
+        <div>
+          <h2>Short intro</h2>
+          <p>I'm a content creator focused on fast-paced video edits, thumbnails that convert, and social media strategies that grow channels quickly. I help brands and creators tell stories and get views.</p>
+          <a class="btn btn-outline" href="about.html">Learn More</a>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <div class="num">+5M</div>
+            <div class="label">Total views</div>
+          </div>
+          <div class="stat">
+            <div class="num">120+</div>
+            <div class="label">Projects</div>
+          </div>
+          <div class="stat">
+            <div class="num">YouTube / Reels</div>
+            <div class="label">Specialist</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured portfolio preview -->
+    <section class="featured container fade-in">
+      <h3>Featured Work</h3>
+      <div class="grid portfolio-grid">
+        <!-- Each item uses an image thumbnail; clicking can link to a video or modal -->
+        <article class="pf-item">
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=60" alt="Video thumbnail">
+            <div class="pf-hover">
+              <h4>Brand Campaign — Quick Cuts</h4>
+              <p>30s product edit, targeted ad</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="pf-item">
+          <a href="#">
+            <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=800&q=60" alt="Video thumbnail">
+            <div class="pf-hover">
+              <h4>Viral Short — Hook edit</h4>
+              <p>Reel optimized edit & captions</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="pf-item">
+          <a href="#">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60" alt="Video thumbnail">
+            <div class="pf-hover">
+              <h4>Thumbnail Design</h4>
+              <p>Click-driving thumbnails</p>
+            </div>
+          </a>
+        </article>
+      </div>
+      <div class="center">
+        <a href="portfolio.html" class="btn btn-primary">See Full Portfolio</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (consistent across pages) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Alex Johnson</div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
